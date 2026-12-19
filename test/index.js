@@ -36,6 +36,13 @@ describe('Govspeak', () => {
     )
   })
 
+  it('Renders call to action after a paragraph', () => {
+    assert.equal(
+      marked('Paragraph\n$CTA\nCall to action\n$CTA'),
+      '<p>Paragraph</p>\n<div class="govspeak-call-to-action">\n  <p>Call to action</p>\n\n</div>'
+    )
+  })
+
   it('Renders contact', () => {
     assert.equal(
       marked('$C\nPhone  \nEmail\n$C'),
