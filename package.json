@@ -17,6 +17,10 @@
     "lib",
     "govspeak"
   ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
   "main": "index.js",
   "sass": "govspeak/all.scss",
   "repository": {

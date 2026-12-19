@@ -1,9 +1,9 @@
-const assert = require('node:assert/strict')
-const { describe, it } = require('node:test')
+import assert from 'node:assert/strict'
+import { describe, it } from 'node:test'
 
-const { marked } = require('marked')
+import { marked } from 'marked'
 
-const govspeak = require('../index.js')
+import govspeak from '../index.js'
 
 describe('Govspeak with RubyGem compatibility', () => {
   marked.use(
