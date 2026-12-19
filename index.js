@@ -1,25 +1,41 @@
+import address from './lib/extensions/address.js'
+import button from './lib/extensions/button.js'
+import callToAction from './lib/extensions/call-to-action.js'
+import contact from './lib/extensions/contact.js'
+import example from './lib/extensions/example.js'
+import formDownload from './lib/extensions/form-download.js'
+import informationCallout from './lib/extensions/information-callout.js'
+import information from './lib/extensions/information.js'
+import place from './lib/extensions/place.js'
+import statHeadline from './lib/extensions/stat-headline.js'
+import { step, steps } from './lib/extensions/steps.js'
+import warningCallout from './lib/extensions/warning-callout.js'
+
 /**
  * Render Govspeak markup
  *
  * @param {object} [options] - Options for the extension
  * @returns {object} A MarkedExtension to be passed to `marked.use()`
  */
-module.exports = function (options = {}) {
+export default function govspeak(options = {}) {
   return {
     extensions: [
-      require('./lib/extensions/address')(options),
-      require('./lib/extensions/button')(options),
-      require('./lib/extensions/call-to-action')(options),
-      require('./lib/extensions/contact')(options),
-      require('./lib/extensions/form-download')(options),
-      require('./lib/extensions/example')(options),
-      require('./lib/extensions/information')(options),
-      require('./lib/extensions/information-callout')(options),
-      require('./lib/extensions/place')(options),
-      require('./lib/extensions/stat-headline')(options),
-      require('./lib/extensions/steps').steps(options),
-      require('./lib/extensions/steps').step(options),
-      require('./lib/extensions/warning-callout')(options)
+      address(options),
+      button(options),
+      callToAction(options),
+      contact(options),
+      formDownload(options),
+      example(options),
+      information(options),
+      informationCallout(options),
+      place(options),
+      statHeadline(options),
+      steps(options),
+      step(options),
+      warningCallout(options)
     ]
   }
 }
+
+// Allow CommonJS consumers to `require()` this package and get the function
+export { govspeak as 'module.exports' }
