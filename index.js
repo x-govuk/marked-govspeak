@@ -12,10 +12,14 @@ import { step, steps } from './lib/extensions/steps.js'
 import warningCallout from './lib/extensions/warning-callout.js'
 
 /**
+ * @import { MarkedExtension } from 'marked'
+ */
+
+/**
  * Render Govspeak markup
  *
- * @param {object} [options] - Options for the extension
- * @returns {object} A MarkedExtension to be passed to `marked.use()`
+ * @param {GovspeakOptions} [options] - Options for the extension
+ * @returns {MarkedExtension} Extension to be passed to `marked.use()`
  */
 export default function govspeak(options = {}) {
   return {
@@ -31,7 +35,7 @@ export default function govspeak(options = {}) {
       place(options),
       statHeadline(options),
       steps(options),
-      step(options),
+      step(),
       warningCallout(options)
     ]
   }

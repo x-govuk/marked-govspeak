@@ -34,7 +34,8 @@
     "lint:js:fix": "eslint '**/*.js' --fix",
     "lint:scss": "stylelint '**/*.scss'",
     "lint:scss:fix": "stylelint '**/*.scss' --fix",
-    "lint": "npm run lint:prettier && npm run lint:js && npm run lint:scss",
+    "lint:types": "tsc -p jsconfig.json",
+    "lint": "npm run lint:prettier && npm run lint:js && npm run lint:scss && npm run lint:types",
     "lint:fix": "npm run lint:prettier:fix && npm run lint:js:fix && npm run lint:scss:fix",
     "test": "node --test",
     "coverage": "node --test --experimental-test-coverage",
@@ -47,12 +48,14 @@
     "marked": "^18.4.2"
   },
   "devDependencies": {
+    "@types/node": "^24.19.5",
     "@x-govuk/eslint-config": "^0.0.3",
     "np": "^12.1.1",
     "prettier": "^3.10.3",
     "stylelint": "^17.16.0",
     "stylelint-config-gds": "^3.0.0",
-    "stylelint-order": "^9.0.0"
+    "stylelint-order": "^9.0.0",
+    "typescript": "^6.0.3"
   },
   "engines": {
     "node": ">=24"
