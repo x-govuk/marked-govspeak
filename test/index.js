@@ -78,6 +78,13 @@ describe('Govspeak', () => {
     )
   })
 
+  it('Renders place after a paragraph', () => {
+    assert.equal(
+      marked('Paragraph\n$P\nThis is a place\n$P'),
+      '<p>Paragraph</p>\n<div class="govspeak-place">\n  <p>This is a place</p>\n\n</div>'
+    )
+  })
+
   it('Renders stat headline', () => {
     assert.equal(
       marked(
