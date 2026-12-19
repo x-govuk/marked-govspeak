@@ -15,8 +15,8 @@ npm install @x-govuk/marked-govspeak
 ## Usage
 
 ```js
-import { marked } from 'marked'
 import govspeak from '@x-govuk/marked-govspeak'
+import { marked } from 'marked'
 
 marked.use(govspeak())
 ```
@@ -59,8 +59,8 @@ The class names used also differ, each prefixed with `govspeak-`. Therefore a `g
 If you wish to generate class names that match those from the Govspeak Ruby gem, you can pass the `govspeakGemCompatibility` option to marked. For example:
 
 ```js
-import { marked } from 'marked'
 import govspeak from '@x-govuk/marked-govspeak'
+import { marked } from 'marked'
 
 marked.use(govspeak({
   govspeakGemCompatibility: true
