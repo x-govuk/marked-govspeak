@@ -55,7 +55,7 @@
     "stylelint": "^17.16.0",
     "stylelint-config-gds": "^3.0.0",
     "stylelint-order": "^9.0.0",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": ">=24"
